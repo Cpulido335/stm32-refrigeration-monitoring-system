@@ -33,7 +33,7 @@ Also on the perfboard there is routing to a 5-pin header for ADXL345 acceleromet
 
 ## Vibration Acquisition and Signal Processing
 
-The ADXL345 is firmly mounted to the Minifridge’s compressor and tracks vibration. The ADXL345 is configured to sample vibration at a sampling rate of 400hz, fire interrupts on INT1 when a new sample is ready and communicate at 400kHz (*I2C Fast-Mode*) through the driver I wrote for it. The ADXL345 has its CS ties to VCC to enable I2C mode as explained in its datasheet.
+The ADXL345 is mounted to the Minifridge’s compressor and tracks vibration. The ADXL345 is configured to sample vibration at a sampling rate of 400hz, fire interrupts on INT1 when a new sample is ready and communicate at 400kHz (*I2C Fast-Mode*) through the driver I wrote for it. The ADXL345 has its CS ties to VCC to enable I2C mode as explained in its datasheet.
 
 First the ADXL345 is initialized and configured in my driver code (*adxl345_driver.c & adxl345_driver.h*), then a dedicated task `findStrongestVibrationAxis` finds the strongest axis of vibration detected on the accelerometer. After `findStrongestVibrationAxis` finds the strongest axis of vibration it signals the task `sampleVibrationADXL345` which takes 1024 samples from the strongest axis and stores them in the vibration frame/buffer. `sampleVibrationADXL345` then signals tasks: `FFT_VibrationBuffer`, and `calculateRMSVibrationFrame` that the vibration frame is ready.
 
