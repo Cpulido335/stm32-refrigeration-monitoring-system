@@ -3,6 +3,7 @@
 ![STM32](https://img.shields.io/badge/STM32-NUCLEO--F446RE-03234B?style=flat-square)
 ![FreeRTOS](https://img.shields.io/badge/RTOS-FreeRTOS-008C45?style=flat-square)
 ![CAN](https://img.shields.io/badge/CAN-500%20kbit%2Fs-2563EB?style=flat-square)
+![I2C](https://img.shields.io/badge/I2C-400%20kHz-7C3AED?style=flat-square)
 ![Language](https://img.shields.io/badge/Language-C-A8B9CC?style=flat-square)
 
 ## Project Overview
