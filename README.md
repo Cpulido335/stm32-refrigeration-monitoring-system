@@ -10,7 +10,7 @@
 RMS is a Refrigeration Monitoring System that utilizes two *NUCLEO-F446RE* Boards running RTOS’s with CMSISV2 + HAL and communicating with each other through a CAN Bus. NodeA acts as the “Acquisition Node” and Collects readings from four temperature sensors and an ADXL345 accelerometer board. NodeB acts as the “Supervisor Node” and receives CAN messages from NodeA which it then displays over UART via its USART2 peripheral.
 
 <p align="center">
-  <img src="photo2.jpeg" alt="Photograph of project" width="800">
+  <img src="docs/photo2.jpeg" alt="Photograph of project" width="800">
 </p>
 
 ---
@@ -26,7 +26,7 @@ Thermistors 1 and 2 are *TT0P-10KC8-T105-1500* pipe-temperature thermistors atta
 Also on the perfboard there is routing to a 5-pin header for ADXL345 accelerometer board (*VCC, GND, SDA, SCL, and INT1*). NodeA communicates with the ADXL345 accelerometer through its I2C1 peripheral. the perfboard design is shown in [RMS Electrical Schematic](RMS_kicad.svg).
 
 <p align="center">
-  <img src="photo3.jpeg" alt="Photograph of perfboard" width="650">
+  <img src="docs/photo3.jpeg" alt="Photograph of perfboard" width="650">
 </p>
 
 ---
@@ -77,6 +77,6 @@ Both boards are connected to SN65HVD230 CAN Board Transceiver Modules which term
 
 <p align="center">
   <a href="RMS_kicad.svg">
-    <img src="RMS_kicad.svg" alt="RMS Electrical Schematic" width="1000">
+    <img src="docs/RMS_kicad.svg" alt="RMS Electrical Schematic" width="1000">
   </a>
 </p>
