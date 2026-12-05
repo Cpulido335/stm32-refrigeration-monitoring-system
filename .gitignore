@@ -1,0 +1,18 @@
+# Generated build outputs
+Debug/
+Release/
+
+# Local debug configurations
+*.launch
+
+# STM32CubeIDE workspace metadata
+.metadata/
+
+# Temporary files
+*.log
+*.bak
+*.tmp
+
+# Windows metadata
+Thumbs.db
+desktop.ini
