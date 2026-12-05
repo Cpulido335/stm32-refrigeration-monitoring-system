@@ -80,3 +80,12 @@ Both boards are connected to SN65HVD230 CAN Board Transceiver Modules which term
     <img src="docs/RMS_kicad.svg" alt="RMS Electrical Schematic" width="1000">
   </a>
 </p>
+
+
+## Console Output
+
+<p align="center">
+  <a href="docs/RMS-console-screenshot.png">
+    <img src="docs/RMS-console-screenshot.png" alt="RMS Console Screenshot" width="1000">
+  </a>
+</p>
